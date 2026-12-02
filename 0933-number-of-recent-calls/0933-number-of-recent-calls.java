@@ -7,7 +7,6 @@ class RecentCounter {
         while(q.size()>0 && t-q.peek()>3000 ){
            q.remove();
         }
-   
         return q.size();
     }
 }
