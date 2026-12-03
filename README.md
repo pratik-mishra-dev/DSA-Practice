@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0242-valid-anagram) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0091-decode-ways) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0064-minimum-path-sum) |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0295-find-median-from-data-stream) |
