@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0771-jewels-and-stones) |
+| [0859-buddy-strings](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0859-buddy-strings) |
 | [0869-reordered-power-of-2](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0869-reordered-power-of-2) |
 | [0904-fruit-into-baskets](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0904-fruit-into-baskets) |
 | [1189-maximum-number-of-balloons](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1189-maximum-number-of-balloons) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0686-repeated-string-match) |
 | [0771-jewels-and-stones](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0771-jewels-and-stones) |
 | [0856-score-of-parentheses](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0856-score-of-parentheses) |
+| [0859-buddy-strings](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0859-buddy-strings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0925-long-pressed-name](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0925-long-pressed-name) |
 | [0940-distinct-subsequences-ii](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0940-distinct-subsequences-ii) |
