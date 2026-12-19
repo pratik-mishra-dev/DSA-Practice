@@ -1,15 +1,11 @@
 class Solution {
-    public int countPrefixes(String[] words, String s) {
-        HashSet<String> set=new HashSet<>();
-        String a="";
-        for(int i=0;i<s.length();i++){
-            a+=s.charAt(i);
-            set.add(a);
+    public static int countPrefixes(String[] words, String s) {
+        int result = 0;
+        for (int i = 0; i < words.length; i++) {
+            if (s.indexOf(words[i]) == 0) {
+                result++;
+            }
         }
-        int count=0;
-        for(int i=0;i<words.length;i++){
-            if(set.contains(words[i])) count++;
-        }
-        return count;
+        return result;
     }
 }
