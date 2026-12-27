@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3870-count-commas-in-range) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
