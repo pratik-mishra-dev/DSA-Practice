@@ -348,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3904-smallest-stable-index-ii](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -519,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2483-minimum-penalty-for-a-shop](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [3904-smallest-stable-index-ii](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Design
 |  |
 | ------- |
