@@ -12,7 +12,6 @@ class Solution {
                 if(max+1<n) diff[max+1]--;
             }
         }
-
         int count=0;
         int sum=0;
 
@@ -23,7 +22,6 @@ class Solution {
                 if(i+1<n) diff[i+1]+=1;
                 if(i+3<n) diff[i+3]-=1;
             }
-
         }
         return count;
     }
