@@ -3,10 +3,9 @@ class Solution {
         HashMap<Integer,Integer> map=new HashMap<>();
         int n=edges.length;
 
-        for(int i=0;i<n;i++){
+        for(int i=0;i<2;i++){
             int a=edges[i][0];
             int b=edges[i][1];
-
                 map.put(a,map.getOrDefault(a,0)+1);
                  map.put(b,map.getOrDefault(b,0)+1);
 
