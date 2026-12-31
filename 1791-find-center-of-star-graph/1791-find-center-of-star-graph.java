@@ -1,8 +1,6 @@
 class Solution {
     public int findCenter(int[][] edges) {
         HashMap<Integer,Integer> map=new HashMap<>();
-        int n=edges.length;
-
         for(int i=0;i<2;i++){
             int a=edges[i][0];
             int b=edges[i][1];
