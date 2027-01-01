@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0867-transpose-matrix](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1094-car-pooling](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1094-car-pooling) |
 | [1260-shift-2d-grid](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1260-shift-2d-grid) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0860-lemonade-change) |
+| [0867-transpose-matrix](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [0904-fruit-into-baskets](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0904-fruit-into-baskets) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1004-max-consecutive-ones-iii](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
@@ -603,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0200-number-of-islands) |
+| [0867-transpose-matrix](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [1254-number-of-closed-islands](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/pratik-mishra-dev/DSA-Practice/tree/master/1267-count-servers-that-communicate) |
