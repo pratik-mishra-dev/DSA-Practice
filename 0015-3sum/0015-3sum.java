@@ -1,34 +1,22 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-        int n = nums.length;
-        Arrays.sort(nums);
+        int n=nums.length;
 
-        HashSet<List<Integer>> set = new HashSet<>();
-        HashMap<Integer, Integer> map = new HashMap<>();
+        HashSet<List<Integer>> set=new HashSet<>();
 
-        for (int i = 0; i < n; i++)
-            map.put(nums[i], i);
-
-        Arrays.sort(nums);
-
-        for (int i = 0; i <= n - 3; i++) {
-            if (nums[i] > 0)
-                break;
-            if (i > 0 && nums[i] == nums[i - 1])
-                continue;
-            int sum = nums[i];
-            for (int j = i + 1; j <= n - 2; j++) {
-                sum += nums[j];
-                int target = -sum;
-                if (map.containsKey(target)) {
-                    int ind = map.get(target);
-                    if (ind > j) {
-                        List<Integer> l = Arrays.asList(nums[i], nums[j], target);
-                        set.add(l);
-                    }
+        for(int i=0;i<n;i++){
+            HashSet<Integer> s=new HashSet<>();
+            for(int j=i+1;j<n;j++){
+                int third=-(nums[i]+nums[j]);
+                if(s.contains(third)){
+                    List<Integer> l=new ArrayList<>();
+                    l.add(nums[i]);
+                     l.add(nums[j]);
+                      l.add(third);
+                    Collections.sort(l);
+                    set.add(l);
                 }
-
-                sum -= nums[j];
+                s.add(nums[j]);
             }
         }
         return new ArrayList<>(set);
